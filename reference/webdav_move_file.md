@@ -75,12 +75,12 @@ if (!inherits(test_server, "try-error"))
     from_path = "Notes.txt",
     to_path = "Notes-renamed.txt",
     verbose = TRUE)
-#> ℹ Base URL: <http://webdavserver.net/User871f21d>
+#> ℹ Base URL: <http://webdavserver.net/User9905a4c>
 #> ℹ Moving from: Notes.txt to: Notes-renamed.txt
-#> ℹ Source Path: <http://webdavserver.net/User871f21d/Notes.txt>
+#> ℹ Source Path: <http://webdavserver.net/User9905a4c/Notes.txt>
 #> ℹ Destination Path:
-#>   <http://webdavserver.net/User871f21d/Notes-renamed.txt>
-#> ℹ Base URL: <http://webdavserver.net/User871f21d/Notes.txt>
+#>   <http://webdavserver.net/User9905a4c/Notes-renamed.txt>
+#> ℹ Base URL: <http://webdavserver.net/User9905a4c/Notes.txt>
 #> ℹ Username: "Not provided"
 #> ✔ Request object created successfully.
 #> ! No authentication added.

@@ -96,8 +96,8 @@ test_server <- "http://webdavserver.net/" |>
 if (!inherits(test_server, "try-error"))
   webdav_list_files(base_url = test_server$url, folder_path = "Sales/", verbose = TRUE)
 #> ℹ Listing files in folder: Sales/
-#> ℹ Full URL: <http://webdavserver.net/Usera2e46f0/Sales>
-#> ℹ Base URL: <http://webdavserver.net/Usera2e46f0/Sales>
+#> ℹ Full URL: <http://webdavserver.net/Userb504700/Sales>
+#> ℹ Base URL: <http://webdavserver.net/Userb504700/Sales>
 #> ℹ Username: "Not provided"
 #> ✔ Request object created successfully.
 #> ! No authentication added.
@@ -105,9 +105,9 @@ if (!inherits(test_server, "try-error"))
 #> # A tibble: 4 × 6
 #>   display_name full_path     creation_date last_modified content_length
 #>   <chr>        <chr>         <chr>         <chr>                  <dbl>
-#> 1 Australia/   http://webda… 2026-10-31T1… Sat, 31 Oct …             NA
-#> 2 Canada/      http://webda… 2026-10-31T1… Sat, 31 Oct …             NA
-#> 3 Europe/      http://webda… 2026-10-31T1… Sat, 31 Oct …             NA
-#> 4 USA/         http://webda… 2026-10-31T1… Sat, 31 Oct …             NA
+#> 1 Australia/   http://webda… 2026-12-04T1… Fri, 04 Dec …             NA
+#> 2 Canada/      http://webda… 2026-12-04T1… Fri, 04 Dec …             NA
+#> 3 Europe/      http://webda… 2026-12-04T1… Fri, 04 Dec …             NA
+#> 4 USA/         http://webda… 2026-12-04T1… Fri, 04 Dec …             NA
 #> # ℹ 1 more variable: is_folder <lgl>
 ```

@@ -2,6 +2,8 @@
 
 ## webdav 0.3.0
 
+CRAN release: 2026-10-31
+
 ### New Features
 
 - New
